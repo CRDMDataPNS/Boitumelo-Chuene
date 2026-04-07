@@ -1,0 +1,142 @@
+[
+  {
+    "objectID": "projects.html",
+    "href": "projects.html",
+    "title": "Projects",
+    "section": "",
+    "text": "This page highlights examples of the work I have done in public health surveillance data, reporting, and analytics.\n\n\nA Python Streamlit dashboard developed to visualise admissions data by year, epidemiological week, syndrome category, and facility.\n\n\n\nDisplays trends for respiratory illness, diarrhoea, fever, and total admissions\nSupports overall and facility-level summaries\nAllows filtering by year and epidemiological week\nProvides downloadable aggregated data outputs\n\n\n\n\nPython, Streamlit, pandas, matplotlib\n\n\n\n\n\nA Streamlit application built to identify missing data, discrepant values, still-admitted cases, and other reporting issues across surveillance datasets.\n\n\n\nDetects missing values and missing records\nFlags discrepant observations across datasets\nHighlights cases requiring follow-up\nProduces downloadable outputs for data review and monitoring\n\n\n\n\nPython, Streamlit, pandas, NumPy\n\n\n\n\n\nAutomated Quarto reports in R designed to compare REDCap and SQL datasets, identify missing study IDs, and summarise discrepancies by year and facility.\n\n\n\nCompares records across REDCap and SQL datasets\nIdentifies complete records missing from SQL\nFlags discrepant values and missing data\nSummarises findings by year and facility\n\n\n\n\nR, Quarto, dplyr, readr, SQL\n\n\n\n\n\nReporting tools created to track screening logs, CIF uploads, labslip uploads, RFOF uploads, and re-sent forms by facility and year.\n\n\n\nSummarises operational reporting indicators\nTracks upload completion and form re-submissions\nProduces year-level and facility-level summaries\nSupports routine surveillance monitoring workflows\n\n\n\n\nR, Quarto, Excel, SQL\n\n\n\n\n\nA set of reporting outputs developed to support continuous data review and performance monitoring across surveillance processes.\n\n\n\nIdentifies missing and inconsistent records\nSupports monitoring of reporting completeness\nImproves visibility into routine data quality issues\nHelps teams focus on records requiring action\n\n\n\n\nPython, R, SQL, Excel, Power BI"
+  },
+  {
+    "objectID": "projects.html#surveillance-admissions-dashboard",
+    "href": "projects.html#surveillance-admissions-dashboard",
+    "title": "Projects",
+    "section": "",
+    "text": "A Python Streamlit dashboard developed to visualise admissions data by year, epidemiological week, syndrome category, and facility.\n\n\n\nDisplays trends for respiratory illness, diarrhoea, fever, and total admissions\nSupports overall and facility-level summaries\nAllows filtering by year and epidemiological week\nProvides downloadable aggregated data outputs\n\n\n\n\nPython, Streamlit, pandas, matplotlib"
+  },
+  {
+    "objectID": "projects.html#data-discrepancy-detection-application",
+    "href": "projects.html#data-discrepancy-detection-application",
+    "title": "Projects",
+    "section": "",
+    "text": "A Streamlit application built to identify missing data, discrepant values, still-admitted cases, and other reporting issues across surveillance datasets.\n\n\n\nDetects missing values and missing records\nFlags discrepant observations across datasets\nHighlights cases requiring follow-up\nProduces downloadable outputs for data review and monitoring\n\n\n\n\nPython, Streamlit, pandas, NumPy"
+  },
+  {
+    "objectID": "projects.html#redcap-vs-sql-comparison-reports",
+    "href": "projects.html#redcap-vs-sql-comparison-reports",
+    "title": "Projects",
+    "section": "",
+    "text": "Automated Quarto reports in R designed to compare REDCap and SQL datasets, identify missing study IDs, and summarise discrepancies by year and facility.\n\n\n\nCompares records across REDCap and SQL datasets\nIdentifies complete records missing from SQL\nFlags discrepant values and missing data\nSummarises findings by year and facility\n\n\n\n\nR, Quarto, dplyr, readr, SQL"
+  },
+  {
+    "objectID": "projects.html#screening-and-enrolment-monitoring-reports",
+    "href": "projects.html#screening-and-enrolment-monitoring-reports",
+    "title": "Projects",
+    "section": "",
+    "text": "Reporting tools created to track screening logs, CIF uploads, labslip uploads, RFOF uploads, and re-sent forms by facility and year.\n\n\n\nSummarises operational reporting indicators\nTracks upload completion and form re-submissions\nProduces year-level and facility-level summaries\nSupports routine surveillance monitoring workflows\n\n\n\n\nR, Quarto, Excel, SQL"
+  },
+  {
+    "objectID": "projects.html#data-quality-and-performance-monitoring",
+    "href": "projects.html#data-quality-and-performance-monitoring",
+    "title": "Projects",
+    "section": "",
+    "text": "A set of reporting outputs developed to support continuous data review and performance monitoring across surveillance processes.\n\n\n\nIdentifies missing and inconsistent records\nSupports monitoring of reporting completeness\nImproves visibility into routine data quality issues\nHelps teams focus on records requiring action\n\n\n\n\nPython, R, SQL, Excel, Power BI"
+  },
+  {
+    "objectID": "contact.html",
+    "href": "contact.html",
+    "title": "Contact",
+    "section": "",
+    "text": "Contact\nThank you for visiting my website.\nI am interested in opportunities related to public health data, surveillance analytics, dashboard development, automated reporting, and data quality improvement.\nIf you would like to connect, collaborate, or discuss a project, feel free to reach out. ## Get in Touch\nName: Boitumelo Chuene\nEmail: boitumelofchuene@outlook.com\nLinkedIn: https://www.linkedin.com/public-profile/settings/?lipi=urn%3Ali%3Apage%3Ad_flagship3_profile_self_edit_contact_info%3B7lgNkdcjQzKqTKRxsassRg%3D%3D\nGitHub: https://github.com/CRDMDataPNS/crdmpneumoniasurveillanceepicalendar"
+  },
+  {
+    "objectID": "about.html",
+    "href": "about.html",
+    "title": "About",
+    "section": "",
+    "text": "I am Boitumelo Chuene, a public health data practitioner with 9 years of experience working with surveillance data.\nMy work focuses on transforming routine public health data into clear, practical outputs that support monitoring, reporting, data quality review, and decision-making. I have developed experience in working with surveillance datasets, automated reporting, dashboard development, and data validation processes.\nI enjoy building tools and reports that make data easier to understand and use. My approach combines public health knowledge with technical skills to support efficient reporting, identify data quality issues, and improve access to useful insights.\n\n\n\nPublic health surveillance data analysis\nAutomated reporting with Quarto and R\nDashboard development using Python Streamlit and Power BI\nData quality assessment and discrepancy detection\nSQL-based data validation and reporting\nFacility-level and year-level monitoring summaries\n\n\n\n\nPython | R | Quarto | SQL | Stata | Excel | Power BI\n\n\n\n\nR\nStata\nExcel\nSQL\nPower BI\n\n\n\n\n\nPost graduate diploma in Public Health (University of Pretoria)\nBachelor of Arts in Health and Social Sciences (UNISA)\nData science practitioner (Academy of York)\n\n\n\n\n\nStrong experience working with surveillance data\nPractical reporting and dashboard development skills\nA focus on data quality, completeness, and consistency\nThe ability to turn complex data into clear and useful outputs\n\n\n\n\n\nPublic health data projects\nData quality and reporting work\nDashboard development\nSurveillance analytics\nFreelance or consulting opportunities"
+  },
+  {
+    "objectID": "about.html#areas-of-work",
+    "href": "about.html#areas-of-work",
+    "title": "About",
+    "section": "",
+    "text": "Public health surveillance data analysis\nAutomated reporting with Quarto and R\nDashboard development using Python Streamlit and Power BI\nData quality assessment and discrepancy detection\nSQL-based data validation and reporting\nFacility-level and year-level monitoring summaries"
+  },
+  {
+    "objectID": "about.html#tools-and-technologies",
+    "href": "about.html#tools-and-technologies",
+    "title": "About",
+    "section": "",
+    "text": "Python | R | Quarto | SQL | Stata | Excel | Power BI"
+  },
+  {
+    "objectID": "about.html#certifications",
+    "href": "about.html#certifications",
+    "title": "About",
+    "section": "",
+    "text": "R\nStata\nExcel\nSQL\nPower BI"
+  },
+  {
+    "objectID": "about.html#qualifications",
+    "href": "about.html#qualifications",
+    "title": "About",
+    "section": "",
+    "text": "Post graduate diploma in Public Health (University of Pretoria)\nBachelor of Arts in Health and Social Sciences (UNISA)\nData science practitioner (Academy of York)"
+  },
+  {
+    "objectID": "about.html#what-i-bring",
+    "href": "about.html#what-i-bring",
+    "title": "About",
+    "section": "",
+    "text": "Strong experience working with surveillance data\nPractical reporting and dashboard development skills\nA focus on data quality, completeness, and consistency\nThe ability to turn complex data into clear and useful outputs"
+  },
+  {
+    "objectID": "about.html#areas-i-am-interested-in",
+    "href": "about.html#areas-i-am-interested-in",
+    "title": "About",
+    "section": "",
+    "text": "Public health data projects\nData quality and reporting work\nDashboard development\nSurveillance analytics\nFreelance or consulting opportunities"
+  },
+  {
+    "objectID": "index.html",
+    "href": "index.html",
+    "title": "Home",
+    "section": "",
+    "text": "Surveillance dashboards, automated reports, and data quality tools.\nI am a public health data practitioner with 9 years of experience working with surveillance data. I build practical tools and reports that support monitoring, data quality review, and decision-making using Python, R, Quarto, SQL, Stata, Excel, and Power BI.\n\n\n\n\nPublic health surveillance data analysis\nData quality checks and discrepancy detection\nDashboard development with Python Streamlit and Power BI\nAutomated reporting with Quarto and R\nSQL-based data validation and reporting\n\n\n\n\n\n\nI have developed Python Streamlit applications for surveillance data visualisation, admissions monitoring, and discrepancy detection.\n\n\n\nI create Quarto reports in R for data comparison, reporting, and facility or year-level summaries.\n\n\n\nMy work includes identifying missing records, discrepant values, incomplete forms, and other data quality issues in surveillance datasets.\n\n\n\n\nPython | R | Quarto | SQL | Stata | Excel | Power BI\n\n\n\n\nAbout\nProjects\nContact"
+  },
+  {
+    "objectID": "index.html#public-health-data-and-analytics",
+    "href": "index.html#public-health-data-and-analytics",
+    "title": "Home",
+    "section": "",
+    "text": "Surveillance dashboards, automated reports, and data quality tools.\nI am a public health data practitioner with 9 years of experience working with surveillance data. I build practical tools and reports that support monitoring, data quality review, and decision-making using Python, R, Quarto, SQL, Stata, Excel, and Power BI."
+  },
+  {
+    "objectID": "index.html#what-i-do",
+    "href": "index.html#what-i-do",
+    "title": "Home",
+    "section": "",
+    "text": "Public health surveillance data analysis\nData quality checks and discrepancy detection\nDashboard development with Python Streamlit and Power BI\nAutomated reporting with Quarto and R\nSQL-based data validation and reporting"
+  },
+  {
+    "objectID": "index.html#featured-work",
+    "href": "index.html#featured-work",
+    "title": "Home",
+    "section": "",
+    "text": "I have developed Python Streamlit applications for surveillance data visualisation, admissions monitoring, and discrepancy detection.\n\n\n\nI create Quarto reports in R for data comparison, reporting, and facility or year-level summaries.\n\n\n\nMy work includes identifying missing records, discrepant values, incomplete forms, and other data quality issues in surveillance datasets."
+  },
+  {
+    "objectID": "index.html#tools",
+    "href": "index.html#tools",
+    "title": "Home",
+    "section": "",
+    "text": "Python | R | Quarto | SQL | Stata | Excel | Power BI"
+  },
+  {
+    "objectID": "index.html#explore",
+    "href": "index.html#explore",
+    "title": "Home",
+    "section": "",
+    "text": "About\nProjects\nContact"
+  }
+]

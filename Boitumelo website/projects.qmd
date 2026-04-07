@@ -1,0 +1,90 @@
+---
+title: Projects
+---
+
+# Projects
+
+This page highlights examples of the work I have done in public health surveillance data, reporting, and analytics.
+
+## 1. Surveillance Admissions Dashboard
+
+A Python Streamlit dashboard developed to visualise admissions data by year, epidemiological week, syndrome category, and facility.
+
+### Key Features
+
+- Displays trends for respiratory illness, diarrhoea, fever, and total admissions
+- Supports overall and facility-level summaries
+- Allows filtering by year and epidemiological week
+- Provides downloadable aggregated data outputs
+
+### Tools Used
+
+Python, Streamlit, pandas, matplotlib
+
+---
+
+## 2. Data Discrepancy Detection Application
+
+A Streamlit application built to identify missing data, discrepant values, still-admitted cases, and other reporting issues across surveillance datasets.
+
+### Key Features
+
+- Detects missing values and missing records
+- Flags discrepant observations across datasets
+- Highlights cases requiring follow-up
+- Produces downloadable outputs for data review and monitoring
+
+### Tools Used
+
+Python, Streamlit, pandas, NumPy
+
+---
+
+## 3. REDCap vs SQL Comparison Reports
+
+Automated Quarto reports in R designed to compare REDCap and SQL datasets, identify missing study IDs, and summarise discrepancies by year and facility.
+
+### Key Features
+
+- Compares records across REDCap and SQL datasets
+- Identifies complete records missing from SQL
+- Flags discrepant values and missing data
+- Summarises findings by year and facility
+
+### Tools Used
+
+R, Quarto, dplyr, readr, SQL
+
+---
+
+## 4. Screening and Enrolment Monitoring Reports
+
+Reporting tools created to track screening logs, CIF uploads, labslip uploads, RFOF uploads, and re-sent forms by facility and year.
+
+### Key Features
+
+- Summarises operational reporting indicators
+- Tracks upload completion and form re-submissions
+- Produces year-level and facility-level summaries
+- Supports routine surveillance monitoring workflows
+
+### Tools Used
+
+R, Quarto, Excel, SQL
+
+---
+
+## 5. Data Quality and Performance Monitoring
+
+A set of reporting outputs developed to support continuous data review and performance monitoring across surveillance processes.
+
+### Key Features
+
+- Identifies missing and inconsistent records
+- Supports monitoring of reporting completeness
+- Improves visibility into routine data quality issues
+- Helps teams focus on records requiring action
+
+### Tools Used
+
+Python, R, SQL, Excel, Power BI
