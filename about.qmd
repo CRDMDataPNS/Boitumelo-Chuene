@@ -1,0 +1,53 @@
+---
+title: About
+---
+
+# About Me
+
+I am Boitumelo Chuene, a public health data practitioner with 9 years of experience working with surveillance data.
+
+My work focuses on transforming routine public health data into clear, practical outputs that support monitoring, reporting, data quality review, and decision-making. I have developed experience in working with surveillance datasets, automated reporting, dashboard development, and data validation processes.
+
+I enjoy building tools and reports that make data easier to understand and use. My approach combines public health knowledge with technical skills to support efficient reporting, identify data quality issues, and improve access to useful insights.
+
+## Areas of Work
+
+- Public health surveillance data analysis
+- Automated reporting with Quarto and R
+- Dashboard development using Python Streamlit and Power BI
+- Data quality assessment and discrepancy detection
+- SQL-based data validation and reporting
+- Facility-level and year-level monitoring summaries
+
+## Tools and Technologies
+
+Python | R | Quarto | SQL | Stata | Excel | Power BI
+
+## Certifications
+
+- R
+- Stata
+- Excel
+- SQL
+- Power BI
+
+## Qualifications
+
+- Post graduate diploma in Public Health (University of Pretoria)
+- Bachelor of Arts in Health and Social Sciences (UNISA)
+- Data science practitioner (Academy of York)
+
+## What I Bring
+
+- Strong experience working with surveillance data
+- Practical reporting and dashboard development skills
+- A focus on data quality, completeness, and consistency
+- The ability to turn complex data into clear and useful outputs
+
+## Areas I Am Interested In
+
+- Public health data projects
+- Data quality and reporting work
+- Dashboard development
+- Surveillance analytics
+- Freelance or consulting opportunities

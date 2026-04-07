@@ -1,0 +1,40 @@
+---
+title: Home
+---
+
+# Boitumelo Chuene
+
+## Public Health Data and Analytics
+
+Surveillance dashboards, automated reports, and data quality tools.
+
+I am a public health data practitioner with 9 years of experience working with surveillance data. I build practical tools and reports that support monitoring, data quality review, and decision-making using Python, R, Quarto, SQL, Stata, Excel, and Power BI.
+
+## What I do
+
+- Public health surveillance data analysis
+- Data quality checks and discrepancy detection
+- Dashboard development with Python Streamlit and Power BI
+- Automated reporting with Quarto and R
+- SQL-based data validation and reporting
+
+## Featured Work
+
+### Surveillance Dashboard Apps
+I have developed Python Streamlit applications for surveillance data visualisation, admissions monitoring, and discrepancy detection.
+
+### Quarto and R Reports
+I create Quarto reports in R for data comparison, reporting, and facility or year-level summaries.
+
+### Data Quality and Monitoring
+My work includes identifying missing records, discrepant values, incomplete forms, and other data quality issues in surveillance datasets.
+
+## Tools
+
+Python | R | Quarto | SQL | Stata | Excel | Power BI
+
+## Explore
+
+- [About](about.qmd)
+- [Projects](projects.qmd)
+- [Contact](contact.qmd)

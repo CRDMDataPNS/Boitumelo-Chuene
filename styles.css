@@ -1,0 +1,19 @@
+body {
+  font-size: 1.05rem;
+}
+
+h1, h2, h3 {
+  color: #1f4e79;
+}
+
+.navbar-brand {
+  font-weight: 700;
+}
+
+a {
+  color: #0b6e4f;
+}
+
+.quarto-title-banner {
+  background: #f4f8fb;
+}
